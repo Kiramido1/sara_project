@@ -1,0 +1,25 @@
+# انسخ هذا الملف إلى .env واملأ القيم
+
+PORT=5000
+HTTPS_PORT=5001
+MONGODB_URI=mongodb://localhost:27017/social-commerce
+JWT_SECRET=your_jwt_secret_here_change_me
+JWT_EXPIRES_IN=7d
+COOKIE_NAME=access_token
+FRONTEND_ORIGIN=https://localhost:5001
+
+# Meta Integration Configuration
+FB_VERIFY_TOKEN=92cceefc09c632685de451656e1c7423f8dd975559bc15af35bea937cedfca45
+FB_PAGE_ACCESS_TOKEN=your_page_access_token_here
+META_API_VERSION=v20.0
+
+# Facebook OAuth Configuration
+FB_APP_ID=your_facebook_app_id_here
+FB_APP_SECRET=your_facebook_app_secret_here
+FB_CALLBACK_URL=https://localhost:5001/auth/facebook/callback
+SESSION_SECRET=your_session_secret_here
+
+# Ngrok Configuration
+# بعد تشغيل: ngrok http 5000
+# استخدم العنوان من ngrok dashboard
+# مثال: https://776249283990.ngrok-free.app/webhook
